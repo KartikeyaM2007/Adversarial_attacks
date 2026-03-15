@@ -1,4 +1,4 @@
-# Constrained Adaptive Attack (CAA) — NeurIPS 2024
+# Constrained Adaptive Attack (CAA) — NeurIPS 2024 , WHite BOX and Black BOX attacks
 
 > Implementation and benchmark of all attacks from  
 > **"Constrained Adaptive Attack: Effective Adversarial Attack Against Deep Neural Networks for Tabular Data"**  
